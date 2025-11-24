@@ -13,6 +13,8 @@
 
 ```curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh ```
 
+ ```source "$HOME/.cargo/env" ```
+
 ### 2. Установка
 
 ```cargo install --git https://github.com/Anna777-111-000/sidekick.git```
